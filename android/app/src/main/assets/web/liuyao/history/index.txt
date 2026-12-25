@@ -1,0 +1,203 @@
+1:"$Sreact.fragment"
+a:I[7150,[],""]
+:HL["/assets/web/liuyao/_next/static/css/83477174f5587aba.css","style"]
+2:T1025,(function () {
+  var g = typeof globalThis !== "undefined" ? globalThis : window;
+  if (typeof g.globalThis === "undefined") {
+    try { g.globalThis = g; } catch (e) {}
+  }
+  if (!Array.prototype.at) {
+    Object.defineProperty(Array.prototype, "at", {
+      value: function (n) {
+        n = Math.trunc(n) || 0;
+        if (n < 0) n += this.length;
+        if (n < 0 || n >= this.length) return undefined;
+        return this[n];
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!String.prototype.at) {
+    Object.defineProperty(String.prototype, "at", {
+      value: function (n) {
+        n = Math.trunc(n) || 0;
+        if (n < 0) n += this.length;
+        if (n < 0 || n >= this.length) return undefined;
+        return this[n];
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!String.prototype.replaceAll) {
+    Object.defineProperty(String.prototype, "replaceAll", {
+      value: function (search, replacement) {
+        if (search instanceof RegExp) {
+          if (!search.global) throw new TypeError("replaceAll must be called with a global RegExp");
+          return this.replace(search, replacement);
+        }
+        return this.split(String(search)).join(String(replacement));
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Object.hasOwn) {
+    Object.hasOwn = function (obj, prop) {
+      return Object.prototype.hasOwnProperty.call(obj, prop);
+    };
+  }
+  if (!Array.prototype.findLast) {
+    Object.defineProperty(Array.prototype, "findLast", {
+      value: function (fn, thisArg) {
+        for (var i = this.length - 1; i >= 0; i--) {
+          if (fn.call(thisArg, this[i], i, this)) return this[i];
+        }
+        return undefined;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.findLastIndex) {
+    Object.defineProperty(Array.prototype, "findLastIndex", {
+      value: function (fn, thisArg) {
+        for (var i = this.length - 1; i >= 0; i--) {
+          if (fn.call(thisArg, this[i], i, this)) return i;
+        }
+        return -1;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.flatMap) {
+    Object.defineProperty(Array.prototype, "flatMap", {
+      value: function (fn, thisArg) {
+        var result = [];
+        for (var i = 0; i < this.length; i++) {
+          var mapped = fn.call(thisArg, this[i], i, this);
+          if (Array.isArray(mapped)) {
+            for (var j = 0; j < mapped.length; j++) result.push(mapped[j]);
+          } else {
+            result.push(mapped);
+          }
+        }
+        return result;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.flat) {
+    Object.defineProperty(Array.prototype, "flat", {
+      value: function (depth) {
+        depth = depth === undefined ? 1 : Number(depth);
+        var result = [];
+        (function flatten(arr, d) {
+          for (var i = 0; i < arr.length; i++) {
+            if (Array.isArray(arr[i]) && d > 0) flatten(arr[i], d - 1);
+            else result.push(arr[i]);
+          }
+        })(this, depth);
+        return result;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Object.fromEntries) {
+    Object.fromEntries = function (entries) {
+      var obj = {};
+      if (entries == null) throw new TypeError("Object.fromEntries requires an iterable");
+      var list = typeof entries[Symbol.iterator] === "function" ? entries : Object.entries(entries);
+      for (var i = 0; i < list.length; i++) {
+        var pair = list[i];
+        obj[pair[0]] = pair[1];
+      }
+      return obj;
+    };
+  }
+  if (!g.queueMicrotask) {
+    g.queueMicrotask = function (cb) {
+      Promise.resolve().then(cb);
+    };
+  }
+  if (!Promise.allSettled) {
+    Promise.allSettled = function (iterable) {
+      return Promise.all(Array.from(iterable).map(function (p) {
+        return Promise.resolve(p).then(
+          function (value) { return { status: "fulfilled", value: value }; },
+          function (reason) { return { status: "rejected", reason: reason }; }
+        );
+      }));
+    };
+  }
+})();0:{"P":null,"b":"JiGAKDemPXaKl8W4XSZ_f","p":"/assets/web/liuyao","c":["","history",""],"i":false,"f":[[["",{"children":["history",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/assets/web/liuyao/_next/static/css/83477174f5587aba.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"className":"min-h-screen flex flex-col","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"]}]}]]}],{"children":["history","$L7",{"children":["__PAGE__","$L8",{},null,false]},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+c:I[9766,[],""]
+d:I[8924,[],""]
+e:I[1959,[],"ClientPageRoot"]
+f:I[3621,["429","static/chunks/app/history/page-5585c69626650df6.js"],"default"]
+12:I[4431,[],"OutletBoundary"]
+14:I[5278,[],"AsyncMetadataOutlet"]
+16:I[4431,[],"ViewportBoundary"]
+18:I[4431,[],"MetadataBoundary"]
+19:"$Sreact.suspense"
+b:T59c,(function () {
+  var pending = {};
+  window.__nativeAI = {
+    _delta: function (id, text) {
+      var p = pending[id];
+      if (p && typeof p.onDelta === "function") {
+        try { p.onDelta(text); } catch (e) {}
+      }
+    },
+    _done: function (id, fullText) {
+      var p = pending[id];
+      if (!p) return;
+      delete pending[id];
+      p.resolve(typeof fullText === "string" ? fullText : "");
+    },
+    _error: function (id, message) {
+      var p = pending[id];
+      if (!p) return;
+      delete pending[id];
+      p.reject(new Error(String(message || "AI 请求失败")));
+    }
+  };
+
+  window.aiChat = function (opts) {
+    opts = opts || {};
+    if (!window.AndroidApp || typeof window.AndroidApp.aiChat !== "function") {
+      return Promise.reject(new Error("当前环境不支持 AI 调用，请在 App 内使用。"));
+    }
+    return new Promise(function (resolve, reject) {
+      var id = "ai_" + Date.now() + "_" + Math.random().toString(36).slice(2);
+      pending[id] = { resolve: resolve, reject: reject, onDelta: opts.onDelta };
+      try {
+        window.AndroidApp.aiChat(id, JSON.stringify({
+          messages: opts.messages || [],
+          maxTokens: opts.maxTokens || 2500,
+          temperature: typeof opts.temperature === "number" ? opts.temperature : 0.7,
+          stream: !!opts.stream
+        }));
+      } catch (e) {
+        delete pending[id];
+        reject(e);
+      }
+    });
+  };
+})();3:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$b"}}]
+4:["$","header",null,{"className":"border-b border-[var(--border)]","children":["$","div",null,{"className":"mx-auto max-w-5xl px-4 h-12 flex items-center justify-between","children":[["$","a",null,{"href":"/assets/web/liuyao/","className":"font-semibold tracking-wide","children":"开元六爻"}],["$","nav",null,{"className":"flex items-center gap-4 text-sm text-[var(--muted)]","children":[["$","a",null,{"href":"/assets/web/liuyao/manual/","className":"hover:text-[var(--fg)]","children":"手动排卦"}],["$","a",null,{"href":"/assets/web/liuyao/history/","className":"hover:text-[var(--fg)]","children":"历史卦象"}]]}]]}]}]
+5:["$","main",null,{"className":"flex-1","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+6:["$","footer",null,{"className":"border-t border-[var(--border)] py-6 text-center text-xs text-[var(--muted)] px-4","children":"本站用于传统文化学习与娱乐参考。六爻结果不构成医疗、法律、财务等专业决策建议；重大事项请咨询相关专业人士。"}]
+7:["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":[["$","$Le",null,{"Component":"$f","searchParams":{},"params":{},"promises":["$@10","$@11"]}],null,["$","$L12",null,{"children":["$L13",["$","$L14",null,{"promise":"$@15"}]]}]]}]
+9:["$","$1","h",{"children":[null,[["$","$L16",null,{"children":"$L17"}],null],["$","$L18",null,{"children":["$","div",null,{"hidden":true,"children":["$","$19",null,{"fallback":null,"children":"$L1a"}]}]}]]}]
+10:{}
+11:"$8:props:children:0:props:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:null
+15:{"metadata":[["$","title","0",{"children":"开元六爻 · 六爻手动排卦与装卦"}],["$","meta","1",{"name":"description","content":"六爻手动排卦 · 自动装卦 · 干支换算 · 规则分析 · AI 解读。可复核的六爻计算引擎与逐爻点选排卦体验。"}]],"error":null,"digest":"$undefined"}
+1a:"$15:metadata"

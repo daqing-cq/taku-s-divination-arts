@@ -1,0 +1,178 @@
+<!DOCTYPE html><!--JiGAKDemPXaKl8W4XSZ_f--><html lang="zh-CN"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/assets/web/liuyao/_next/static/css/83477174f5587aba.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/assets/web/liuyao/_next/static/chunks/webpack-f2754983c54987db.js"/><script src="/assets/web/liuyao/_next/static/chunks/4bd1b696-c023c6e3521b1417.js" async=""></script><script src="/assets/web/liuyao/_next/static/chunks/255-3746edd6c5be8bcb.js" async=""></script><script src="/assets/web/liuyao/_next/static/chunks/main-app-f1f0d9bb9f4d92c6.js" async=""></script><script src="/assets/web/liuyao/_next/static/chunks/0-a23a03fe89361c68.js" async=""></script><script src="/assets/web/liuyao/_next/static/chunks/app/manual/page-312a51e69e02f9cd.js" async=""></script><title>开元六爻 · 六爻手动排卦与装卦</title><meta name="description" content="六爻手动排卦 · 自动装卦 · 干支换算 · 规则分析 · AI 解读。可复核的六爻计算引擎与逐爻点选排卦体验。"/><script src="/assets/web/liuyao/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body class="min-h-screen flex flex-col"><div hidden=""><!--$--><!--/$--></div><script>(function () {
+  var g = typeof globalThis !== "undefined" ? globalThis : window;
+  if (typeof g.globalThis === "undefined") {
+    try { g.globalThis = g; } catch (e) {}
+  }
+  if (!Array.prototype.at) {
+    Object.defineProperty(Array.prototype, "at", {
+      value: function (n) {
+        n = Math.trunc(n) || 0;
+        if (n < 0) n += this.length;
+        if (n < 0 || n >= this.length) return undefined;
+        return this[n];
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!String.prototype.at) {
+    Object.defineProperty(String.prototype, "at", {
+      value: function (n) {
+        n = Math.trunc(n) || 0;
+        if (n < 0) n += this.length;
+        if (n < 0 || n >= this.length) return undefined;
+        return this[n];
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!String.prototype.replaceAll) {
+    Object.defineProperty(String.prototype, "replaceAll", {
+      value: function (search, replacement) {
+        if (search instanceof RegExp) {
+          if (!search.global) throw new TypeError("replaceAll must be called with a global RegExp");
+          return this.replace(search, replacement);
+        }
+        return this.split(String(search)).join(String(replacement));
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Object.hasOwn) {
+    Object.hasOwn = function (obj, prop) {
+      return Object.prototype.hasOwnProperty.call(obj, prop);
+    };
+  }
+  if (!Array.prototype.findLast) {
+    Object.defineProperty(Array.prototype, "findLast", {
+      value: function (fn, thisArg) {
+        for (var i = this.length - 1; i >= 0; i--) {
+          if (fn.call(thisArg, this[i], i, this)) return this[i];
+        }
+        return undefined;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.findLastIndex) {
+    Object.defineProperty(Array.prototype, "findLastIndex", {
+      value: function (fn, thisArg) {
+        for (var i = this.length - 1; i >= 0; i--) {
+          if (fn.call(thisArg, this[i], i, this)) return i;
+        }
+        return -1;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.flatMap) {
+    Object.defineProperty(Array.prototype, "flatMap", {
+      value: function (fn, thisArg) {
+        var result = [];
+        for (var i = 0; i < this.length; i++) {
+          var mapped = fn.call(thisArg, this[i], i, this);
+          if (Array.isArray(mapped)) {
+            for (var j = 0; j < mapped.length; j++) result.push(mapped[j]);
+          } else {
+            result.push(mapped);
+          }
+        }
+        return result;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Array.prototype.flat) {
+    Object.defineProperty(Array.prototype, "flat", {
+      value: function (depth) {
+        depth = depth === undefined ? 1 : Number(depth);
+        var result = [];
+        (function flatten(arr, d) {
+          for (var i = 0; i < arr.length; i++) {
+            if (Array.isArray(arr[i]) && d > 0) flatten(arr[i], d - 1);
+            else result.push(arr[i]);
+          }
+        })(this, depth);
+        return result;
+      },
+      writable: true,
+      configurable: true
+    });
+  }
+  if (!Object.fromEntries) {
+    Object.fromEntries = function (entries) {
+      var obj = {};
+      if (entries == null) throw new TypeError("Object.fromEntries requires an iterable");
+      var list = typeof entries[Symbol.iterator] === "function" ? entries : Object.entries(entries);
+      for (var i = 0; i < list.length; i++) {
+        var pair = list[i];
+        obj[pair[0]] = pair[1];
+      }
+      return obj;
+    };
+  }
+  if (!g.queueMicrotask) {
+    g.queueMicrotask = function (cb) {
+      Promise.resolve().then(cb);
+    };
+  }
+  if (!Promise.allSettled) {
+    Promise.allSettled = function (iterable) {
+      return Promise.all(Array.from(iterable).map(function (p) {
+        return Promise.resolve(p).then(
+          function (value) { return { status: "fulfilled", value: value }; },
+          function (reason) { return { status: "rejected", reason: reason }; }
+        );
+      }));
+    };
+  }
+})();</script><script>(function () {
+  var pending = {};
+  window.__nativeAI = {
+    _delta: function (id, text) {
+      var p = pending[id];
+      if (p && typeof p.onDelta === "function") {
+        try { p.onDelta(text); } catch (e) {}
+      }
+    },
+    _done: function (id, fullText) {
+      var p = pending[id];
+      if (!p) return;
+      delete pending[id];
+      p.resolve(typeof fullText === "string" ? fullText : "");
+    },
+    _error: function (id, message) {
+      var p = pending[id];
+      if (!p) return;
+      delete pending[id];
+      p.reject(new Error(String(message || "AI 请求失败")));
+    }
+  };
+
+  window.aiChat = function (opts) {
+    opts = opts || {};
+    if (!window.AndroidApp || typeof window.AndroidApp.aiChat !== "function") {
+      return Promise.reject(new Error("当前环境不支持 AI 调用，请在 App 内使用。"));
+    }
+    return new Promise(function (resolve, reject) {
+      var id = "ai_" + Date.now() + "_" + Math.random().toString(36).slice(2);
+      pending[id] = { resolve: resolve, reject: reject, onDelta: opts.onDelta };
+      try {
+        window.AndroidApp.aiChat(id, JSON.stringify({
+          messages: opts.messages || [],
+          maxTokens: opts.maxTokens || 2500,
+          temperature: typeof opts.temperature === "number" ? opts.temperature : 0.7,
+          stream: !!opts.stream
+        }));
+      } catch (e) {
+        delete pending[id];
+        reject(e);
+      }
+    });
+  };
+})();</script><header class="border-b border-[var(--border)]"><div class="mx-auto max-w-5xl px-4 h-12 flex items-center justify-between"><a href="/assets/web/liuyao/" class="font-semibold tracking-wide">开元六爻</a><nav class="flex items-center gap-4 text-sm text-[var(--muted)]"><a href="/assets/web/liuyao/manual/" class="hover:text-[var(--fg)]">手动排卦</a><a href="/assets/web/liuyao/history/" class="hover:text-[var(--fg)]">历史卦象</a></nav></div></header><main class="flex-1"><div class="mx-auto max-w-xl px-2 py-8 sm:px-4"><h1 class="text-xl font-semibold">手动排卦</h1><p class="mt-1 text-xs leading-5 text-[var(--muted)]">自初爻至上爻逐爻设置，默认全为阳爻：点击卦线切换为阴爻，再点切回阳爻，可反复切换；勾选「动爻」即为老阳 / 老阴。</p><section class="mt-6 rounded-lg border border-[var(--border)] p-4"><div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">上爻</span><button type="button" aria-label="上爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">五爻</span><button type="button" aria-label="五爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">四爻</span><button type="button" aria-label="四爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">三爻</span><button type="button" aria-label="三爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">二爻</span><button type="button" aria-label="二爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div><div class="flex items-center gap-3 border-b border-[var(--border)] py-2 last:border-b-0"><span class="w-8 shrink-0 text-sm text-[var(--muted)]">初爻</span><button type="button" aria-label="初爻：阳爻，点击切换阴阳" class="flex min-w-0 flex-1 items-center gap-2 rounded-md px-1 py-1 hover:bg-black/5"><span class="relative block h-4 min-w-0 flex-1"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="w-4 shrink-0 text-center text-base leading-none"></span></button><span class="w-8 shrink-0 text-sm text-[var(--yang)]">少阳</span><label class="flex w-16 shrink-0 cursor-pointer items-center gap-1.5 text-sm"><input type="checkbox"/>动爻</label></div></div><div class="mt-4 rounded-md bg-black/[0.03] px-2 py-3"><div class="flex items-center justify-center gap-0.5 sm:gap-x-6"><figure class="w-[124px] shrink-0 text-center sm:w-auto"><figcaption class="mb-2 text-sm font-medium">本卦 <!-- -->乾为天<span class="ml-1 text-xs font-normal text-[var(--muted)]">乾<!-- -->宫</span></figcaption><div class="sm:hidden"><div class="flex flex-col justify-center gap-1" aria-hidden="true"><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">父母 壬戌</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3">世</span></div><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">兄弟 壬申</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3"></span></div><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">官鬼 壬午</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3"></span></div><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">父母 甲辰</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3">应</span></div><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">妻财 甲寅</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3"></span></div><div class="flex items-center gap-[2px] text-[10px] leading-4"><span class="shrink-0 text-right w-[44px]">子孙 甲子</span><span class="relative inline-block shrink-0 " style="width:50px;height:6px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-3 text-[11px] leading-4"></span><span class="shrink-0 text-[var(--muted)] w-3"></span></div></div></div><div class="hidden sm:block"><div class="flex flex-col justify-center gap-1.5" aria-hidden="true"><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">父母 壬戌</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6">世</span></div><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">兄弟 壬申</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6"></span></div><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">官鬼 壬午</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6"></span></div><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">父母 甲辰</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6">应</span></div><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">妻财 甲寅</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6"></span></div><div class="flex items-center gap-2 text-xs leading-4"><span class="shrink-0 text-right w-14">子孙 甲子</span><span class="relative inline-block shrink-0 " style="width:72px;height:9px" aria-hidden="true"><span class="absolute inset-y-0 left-0 right-0 rounded-[2px] bg-[var(--yang)]"></span></span><span class="shrink-0 text-center w-4 text-sm leading-4"></span><span class="shrink-0 text-[var(--muted)] w-6"></span></div></div></div></figure><p class="w-[124px] shrink-0 text-center text-xs text-[var(--muted)] sm:w-40">无动爻，无变卦</p></div></div></section><section class="mt-4 rounded-lg border border-[var(--border)] p-4"><h2 class="text-sm font-medium">卦问（均可选）</h2><input maxLength="500" placeholder="所问事项，例如：明天面试能否顺利" aria-label="所问事项" class="mt-3 h-10 w-full rounded-md border border-[var(--border)] px-3 text-sm outline-none focus:border-[var(--accent)]" value=""/><div class="mt-3 flex items-center gap-3 text-sm"><span class="w-10 shrink-0 text-[var(--muted)]">性别</span><div class="flex gap-2"><button type="button" aria-pressed="false" class="h-8 rounded-full border px-4 text-xs border-[var(--border)]">男</button><button type="button" aria-pressed="false" class="h-8 rounded-full border px-4 text-xs border-[var(--border)]">女</button><button type="button" aria-pressed="true" class="h-8 rounded-full border px-4 text-xs border-[var(--fg)] bg-[var(--fg)] text-[var(--bg)]">未填</button></div></div><div class="mt-3 flex items-center gap-3 text-sm"><label for="manual-category" class="w-10 shrink-0 text-[var(--muted)]">类别</label><select id="manual-category" class="h-9 rounded-md border border-[var(--border)] bg-white px-2 text-sm outline-none focus:border-[var(--accent)] flex-1"><option value="" selected="">未选择（按「其他」分析）</option><option value="自己吉凶">自己吉凶</option><option value="求财">求财</option><option value="工作/官职">工作/官职</option><option value="考试/功名">考试/功名</option><option value="疾病">疾病</option><option value="婚姻">婚姻</option><option value="寻物">寻物</option><option value="房屋/车辆/合同/文书">房屋/车辆/合同/文书</option><option value="子女/宠物/医药">子女/宠物/医药</option><option value="朋友/竞争/合作">朋友/竞争/合作</option><option value="其他">其他</option></select></div></section><section class="mt-4 rounded-lg border border-[var(--border)] p-4"><h2 class="text-sm font-medium">起卦时间</h2><div class="mt-3 grid grid-cols-3 gap-2"><button type="button" aria-pressed="true" class="h-9 rounded-md border text-xs border-[var(--fg)] bg-[var(--fg)] text-[var(--bg)]">当前北京时间</button><button type="button" aria-pressed="false" class="h-9 rounded-md border text-xs border-[var(--border)] hover:border-[var(--muted)]">手动选择时间</button><button type="button" aria-pressed="false" class="h-9 rounded-md border text-xs border-[var(--border)] hover:border-[var(--muted)]">直接输入干支</button></div><div class="mt-3 text-sm">当前北京时间<span class="ml-2 font-medium tracking-wide">—</span><p class="mt-1 text-xs text-[var(--muted)]">以点击「生成排卦」瞬间为准</p></div><p class="mt-3 text-xs leading-5 text-[var(--muted)]">支持公元 1000–3000 年的北京时间（含历史夏令时）；年柱以立春换年、月柱以交节时刻换月；23:00 起日柱、时柱按次日子时计。</p></section><button type="button" class="mt-6 h-12 w-full rounded-full bg-[var(--fg)] text-[var(--bg)] tracking-widest hover:opacity-90">生成排盘</button></div><!--$--><!--/$--></main><footer class="border-t border-[var(--border)] py-6 text-center text-xs text-[var(--muted)] px-4">本站用于传统文化学习与娱乐参考。六爻结果不构成医疗、法律、财务等专业决策建议；重大事项请咨询相关专业人士。</footer><script src="/assets/web/liuyao/_next/static/chunks/webpack-f2754983c54987db.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\na:I[7150,[],\"\"]\n:HL[\"/assets/web/liuyao/_next/static/css/83477174f5587aba.css\",\"style\"]\n2:T1025,"])</script><script>self.__next_f.push([1,"(function () {\n  var g = typeof globalThis !== \"undefined\" ? globalThis : window;\n  if (typeof g.globalThis === \"undefined\") {\n    try { g.globalThis = g; } catch (e) {}\n  }\n  if (!Array.prototype.at) {\n    Object.defineProperty(Array.prototype, \"at\", {\n      value: function (n) {\n        n = Math.trunc(n) || 0;\n        if (n \u003c 0) n += this.length;\n        if (n \u003c 0 || n \u003e= this.length) return undefined;\n        return this[n];\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!String.prototype.at) {\n    Object.defineProperty(String.prototype, \"at\", {\n      value: function (n) {\n        n = Math.trunc(n) || 0;\n        if (n \u003c 0) n += this.length;\n        if (n \u003c 0 || n \u003e= this.length) return undefined;\n        return this[n];\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!String.prototype.replaceAll) {\n    Object.defineProperty(String.prototype, \"replaceAll\", {\n      value: function (search, replacement) {\n        if (search instanceof RegExp) {\n          if (!search.global) throw new TypeError(\"replaceAll must be called with a global RegExp\");\n          return this.replace(search, replacement);\n        }\n        return this.split(String(search)).join(String(replacement));\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!Object.hasOwn) {\n    Object.hasOwn = function (obj, prop) {\n      return Object.prototype.hasOwnProperty.call(obj, prop);\n    };\n  }\n  if (!Array.prototype.findLast) {\n    Object.defineProperty(Array.prototype, \"findLast\", {\n      value: function (fn, thisArg) {\n        for (var i = this.length - 1; i \u003e= 0; i--) {\n          if (fn.call(thisArg, this[i], i, this)) return this[i];\n        }\n        return undefined;\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!Array.prototype.findLastIndex) {\n    Object.defineProperty(Array.prototype, \"findLastIndex\", {\n      value: function (fn, thisArg) {\n        for (var i = this.length - 1; i \u003e= 0; i--) {\n          if (fn.call(thisArg, this[i], i, this)) return i;\n        }\n        return -1;\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!Array.prototype.flatMap) {\n    Object.defineProperty(Array.prototype, \"flatMap\", {\n      value: function (fn, thisArg) {\n        var result = [];\n        for (var i = 0; i \u003c this.length; i++) {\n          var mapped = fn.call(thisArg, this[i], i, this);\n          if (Array.isArray(mapped)) {\n            for (var j = 0; j \u003c mapped.length; j++) result.push(mapped[j]);\n          } else {\n            result.push(mapped);\n          }\n        }\n        return result;\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!Array.prototype.flat) {\n    Object.defineProperty(Array.prototype, \"flat\", {\n      value: function (depth) {\n        depth = depth === undefined ? 1 : Number(depth);\n        var result = [];\n        (function flatten(arr, d) {\n          for (var i = 0; i \u003c arr.length; i++) {\n            if (Array.isArray(arr[i]) \u0026\u0026 d \u003e 0) flatten(arr[i], d - 1);\n            else result.push(arr[i]);\n          }\n        })(this, depth);\n        return result;\n      },\n      writable: true,\n      configurable: true\n    });\n  }\n  if (!Object.fromEntries) {\n    Object.fromEntries = function (entries) {\n      var obj = {};\n      if (entries == null) throw new TypeError(\"Object.fromEntries requires an iterable\");\n      var list = typeof entries[Symbol.iterator] === \"function\" ? entries : Object.entries(entries);\n      for (var i = 0; i \u003c list.length; i++) {\n        var pair = list[i];\n        obj[pair[0]] = pair[1];\n      }\n      return obj;\n    };\n  }\n  if (!g.queueMicrotask) {\n    g.queueMicrotask = function (cb) {\n      Promise.resolve().then(cb);\n    };\n  }\n  if (!Promise.allSettled) {\n    Promise.allSettled = function (iterable) {\n      return Promise.all(Array.from(iterable).map(function (p) {\n        return Promise.resolve(p).then(\n          function (value) { return { status: \"fulfilled\", value: value }; },\n          function (reason) { return { status: \"rejected\", reason: reason }; }\n        );\n      }));\n    };\n  }\n})();"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"JiGAKDemPXaKl8W4XSZ_f\",\"p\":\"/assets/web/liuyao\",\"c\":[\"\",\"manual\",\"\"],\"i\":false,\"f\":[[[\"\",{\"children\":[\"manual\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],[\"\",[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/assets/web/liuyao/_next/static/css/83477174f5587aba.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"zh-CN\",\"children\":[\"$\",\"body\",null,{\"className\":\"min-h-screen flex flex-col\",\"children\":[[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$2\"}}],\"$L3\",\"$L4\",\"$L5\",\"$L6\"]}]}]]}],{\"children\":[\"manual\",\"$L7\",{\"children\":[\"__PAGE__\",\"$L8\",{},null,false]},null,false]},null,false],\"$L9\",false]],\"m\":\"$undefined\",\"G\":[\"$a\",[]],\"s\":false,\"S\":true}\n"])</script><script>self.__next_f.push([1,"c:I[9766,[],\"\"]\nd:I[8924,[],\"\"]\ne:I[1959,[],\"ClientPageRoot\"]\nf:I[8513,[\"0\",\"static/chunks/0-a23a03fe89361c68.js\",\"409\",\"static/chunks/app/manual/page-312a51e69e02f9cd.js\"],\"default\"]\n12:I[4431,[],\"OutletBoundary\"]\n14:I[5278,[],\"AsyncMetadataOutlet\"]\n16:I[4431,[],\"ViewportBoundary\"]\n18:I[4431,[],\"MetadataBoundary\"]\n19:\"$Sreact.suspense\"\nb:T59c,"])</script><script>self.__next_f.push([1,"(function () {\n  var pending = {};\n  window.__nativeAI = {\n    _delta: function (id, text) {\n      var p = pending[id];\n      if (p \u0026\u0026 typeof p.onDelta === \"function\") {\n        try { p.onDelta(text); } catch (e) {}\n      }\n    },\n    _done: function (id, fullText) {\n      var p = pending[id];\n      if (!p) return;\n      delete pending[id];\n      p.resolve(typeof fullText === \"string\" ? fullText : \"\");\n    },\n    _error: function (id, message) {\n      var p = pending[id];\n      if (!p) return;\n      delete pending[id];\n      p.reject(new Error(String(message || \"AI 请求失败\")));\n    }\n  };\n\n  window.aiChat = function (opts) {\n    opts = opts || {};\n    if (!window.AndroidApp || typeof window.AndroidApp.aiChat !== \"function\") {\n      return Promise.reject(new Error(\"当前环境不支持 AI 调用，请在 App 内使用。\"));\n    }\n    return new Promise(function (resolve, reject) {\n      var id = \"ai_\" + Date.now() + \"_\" + Math.random().toString(36).slice(2);\n      pending[id] = { resolve: resolve, reject: reject, onDelta: opts.onDelta };\n      try {\n        window.AndroidApp.aiChat(id, JSON.stringify({\n          messages: opts.messages || [],\n          maxTokens: opts.maxTokens || 2500,\n          temperature: typeof opts.temperature === \"number\" ? opts.temperature : 0.7,\n          stream: !!opts.stream\n        }));\n      } catch (e) {\n        delete pending[id];\n        reject(e);\n      }\n    });\n  };\n})();"])</script><script>self.__next_f.push([1,"3:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$b\"}}]\n4:[\"$\",\"header\",null,{\"className\":\"border-b border-[var(--border)]\",\"children\":[\"$\",\"div\",null,{\"className\":\"mx-auto max-w-5xl px-4 h-12 flex items-center justify-between\",\"children\":[[\"$\",\"a\",null,{\"href\":\"/assets/web/liuyao/\",\"className\":\"font-semibold tracking-wide\",\"children\":\"开元六爻\"}],[\"$\",\"nav\",null,{\"className\":\"flex items-center gap-4 text-sm text-[var(--muted)]\",\"children\":[[\"$\",\"a\",null,{\"href\":\"/assets/web/liuyao/manual/\",\"className\":\"hover:text-[var(--fg)]\",\"children\":\"手动排卦\"}],[\"$\",\"a\",null,{\"href\":\"/assets/web/liuyao/history/\",\"className\":\"hover:text-[var(--fg)]\",\"children\":\"历史卦象\"}]]}]]}]}]\n"])</script><script>self.__next_f.push([1,"5:[\"$\",\"main\",null,{\"className\":\"flex-1\",\"children\":[\"$\",\"$Lc\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$Ld\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]\n"])</script><script>self.__next_f.push([1,"6:[\"$\",\"footer\",null,{\"className\":\"border-t border-[var(--border)] py-6 text-center text-xs text-[var(--muted)] px-4\",\"children\":\"本站用于传统文化学习与娱乐参考。六爻结果不构成医疗、法律、财务等专业决策建议；重大事项请咨询相关专业人士。\"}]\n7:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$Lc\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$Ld\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\n8:[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"$Le\",null,{\"Component\":\"$f\",\"searchParams\":{},\"params\":{},\"promises\":[\"$@10\",\"$@11\"]}],null,[\"$\",\"$L12\",null,{\"children\":[\"$L13\",[\"$\",\"$L14\",null,{\"promise\":\"$@15\"}]]}]]}]\n9:[\"$\",\"$1\",\"h\",{\"children\":[null,[[\"$\",\"$L16\",null,{\"children\":\"$L17\"}],null],[\"$\",\"$L18\",null,{\"children\":[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$19\",null,{\"fallback\":null,\"children\":\"$L1a\"}]}]}]]}]\n"])</script><script>self.__next_f.push([1,"10:{}\n11:\"$8:props:children:0:props:params\"\n"])</script><script>self.__next_f.push([1,"17:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n13:null\n"])</script><script>self.__next_f.push([1,"15:{\"metadata\":[[\"$\",\"title\",\"0\",{\"children\":\"开元六爻 · 六爻手动排卦与装卦\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"六爻手动排卦 · 自动装卦 · 干支换算 · 规则分析 · AI 解读。可复核的六爻计算引擎与逐爻点选排卦体验。\"}]],\"error\":null,\"digest\":\"$undefined\"}\n"])</script><script>self.__next_f.push([1,"1a:\"$15:metadata\"\n"])</script></body></html>
