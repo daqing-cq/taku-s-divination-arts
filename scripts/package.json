@@ -1,0 +1,13 @@
+{
+  "name": "taku-divination-arts-scripts",
+  "version": "1.7.0",
+  "private": true,
+  "description": "Build/sync and headless-browser test scripts for taku's divination arts",
+  "scripts": {
+    "sync-assets": "node sync-assets.mjs",
+    "test:web": "node test-web-ui.js"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
